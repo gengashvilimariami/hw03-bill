@@ -1,0 +1,11 @@
+const billtext = Number (87);
+const friends=4;
+const wallet=25;
+const bill = Number (billtext);
+const leftover = bill % friends;
+const share = (bill-leftover)/friends;
+if (friends % 2 ===0);
+console.log(Number("ten"))
+//აბრუნებს NaB-ს რადგან ტექსტი "ten" რიცხვად ვერ გარდაიქმნება//
+if (friends % 2 ===0);
+console.log ("ლუწია");
